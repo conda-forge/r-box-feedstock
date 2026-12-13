@@ -3,7 +3,7 @@
 
 package:
   name: r-box
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0c6514e244c73177b4057357dcb58526957943c88e80640cb3a2278b90598b00
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
